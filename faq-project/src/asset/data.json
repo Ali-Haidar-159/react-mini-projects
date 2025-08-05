@@ -1,0 +1,27 @@
+[
+  {
+    "id": 201,
+    "question": "What is React.js?",
+    "ans": "React.js is a JavaScript library for building user interfaces."
+  },
+  {
+    "id": 202,
+    "question": "What is the difference between HTML and HTML5?",
+    "ans": "HTML5 is the latest version of HTML with new features like semantic tags, audio/video support, and more."
+  },
+  {
+    "id": 203,
+    "question": "How does CSS work with HTML?",
+    "ans": "CSS styles the HTML content by controlling its layout, color, fonts, and overall appearance."
+  },
+  {
+    "id": 204,
+    "question": "What is Node.js used for?",
+    "ans": "Node.js is used to run JavaScript on the server side, enabling backend development using JavaScript."
+  },
+  {
+    "id": 205,
+    "question": "What is the use of useState in React?",
+    "ans": "useState is a React hook that allows you to manage and update state within functional components."
+  }
+]

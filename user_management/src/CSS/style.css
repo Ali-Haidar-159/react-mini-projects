@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#mainDiv{
+    margin: 20px;
+}
+
+.nav{
+    padding: 10px;
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+#navbar{
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid rgb(115, 154, 199);
+    background-color: rgb(175, 212, 255);
+    text-align: center;
+}
+
+.active{
+    color: red;
+}
+
+#allCards{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    padding: 15px;
+    margin: 15px;
+}
+
+.myCard{
+    margin: 10px;
+    border: 2px solid rgb(151, 181, 70);
+    padding: 10px;
+    background-color: antiquewhite;
+    border-radius: 10px;
+}
+
+.myCard button{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    margin: 10px 0px 0px 0px;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+.skill-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 10px;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.skill-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.skill-category,
+.skill-level {
+    font-size: 1rem;
+    margin: 4px 0;
+}
+
+
+#allSkillCards{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+}

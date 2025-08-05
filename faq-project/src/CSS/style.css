@@ -1,0 +1,48 @@
+#mainSection{
+    background-color: rgb(147, 153, 151);
+    padding: 25px;
+    border-radius: 10px ;
+}
+
+#mainDiv{
+    background-color: rgb(147, 153, 151);
+    height: 73vh;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#secondDiv{
+    width: 70%;
+    border-radius: 10px;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+#secondDiv h2{
+    color: tomato;
+}
+
+#thirdDiv{
+
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+
+}
+
+#thirdDiv button{
+    width: 80px;
+    font-size: 1.2rem;
+}
+
+#thirdDiv button:hover{
+    cursor: pointer;
+    background-color: goldenrod;
+}
+
+p{
+    font-size: 1.5rem;
+}
